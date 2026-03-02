@@ -1,5 +1,11 @@
 # @livekit/agents
 
+## 1.0.49
+
+### Patch Changes
+
+- Add AEC warmup functionality to AgentSession and AgentActivity - [#1091](https://github.com/livekit/agents-js/pull/1091) ([@toubatbrian](https://github.com/toubatbrian))
+
 ## 1.0.48
 
 ### Patch Changes

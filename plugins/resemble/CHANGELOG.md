@@ -1,5 +1,12 @@
 # @livekit/agents-plugin-resemble
 
+## 1.0.49
+
+### Patch Changes
+
+- Updated dependencies [[`3e0c6be2af335c4a972c8c772d92ccb3124b6de6`](https://github.com/livekit/agents-js/commit/3e0c6be2af335c4a972c8c772d92ccb3124b6de6)]:
+  - @livekit/agents@1.0.49
+
 ## 1.0.48
 
 ### Patch Changes
